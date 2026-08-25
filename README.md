@@ -172,20 +172,6 @@ Netflix-Movie-Data-Analysis/
 
 ---
 
-# 🚀 How to Run the Project
-
-1. Clone or download this repository.
-2. Open `netflix_data_analysis.ipynb` in Jupyter Notebook or VS Code.
-3. Make sure the dataset is in the same project directory.
-4. Install the required libraries if necessary:
-
-```bash
-pip install pandas numpy matplotlib seaborn
-```
-
-5. Run the notebook cells sequentially.
-
----
 
 # 📌 Conclusion
 
