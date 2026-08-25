@@ -130,7 +130,7 @@ The year **2020** has the highest number of movie releases in the dataset.
 
 The **Adventure** genre has the highest average popularity among the genres analyzed.
 
-![Genre Popularity](images/genre_popularity.png)
+![Genre Popularity](images/highest_average_distribution.png)
 
 ---
 
@@ -138,7 +138,7 @@ The **Adventure** genre has the highest average popularity among the genres anal
 
 The analysis identifies the **top 10 movies based on their popularity scores**, with **Spider-Man: No Way Home** ranking first.
 
-![Top Popular Movies](images/top_10_popular_movies.png)
+![Top Popular Movies](images/10_most_popular_movies_distribution.png)
 
 ---
 
